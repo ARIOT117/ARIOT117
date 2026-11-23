@@ -35,7 +35,7 @@ An Android app for strength routines: open it, see what is on today, log the wor
 An API with 1,257 exercises. Each one has an SVG animation, Spanish content and metadata (difficulty, mechanics, force, equipment).
 - **My role:** wrote the build instructions, generated the animated SVGs and wrote the exercise information.
 - **Stack:** Node.js
-- **→** [Repo](https://github.com/5-5DE/ApiGym)
+- **→** [Live](https://apigym-production-b297.up.railway.app/) · [Repo](https://github.com/5-5DE/ApiGym)
 
 ### ARDANG — local-first AI assistant over my notes · *solo project*
 A personal assistant that answers questions from my Obsidian vault using a language model running on my own PC — no cloud, and every answer shows which notes it came from.
@@ -59,7 +59,7 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 - **Stack:** TypeScript · React Native (Expo) · PostgreSQL · Supabase
 - **→** [Repo](https://github.com/Gangbangers-Evolution/Zumek)
 
-<sub>Also: <a href="https://github.com/ARIOT117/CATSTORE">CATSTORE</a> (Snacks and Cats) — PHP + MySQL site for a cat café in Chihuahua: menu, accounts, persistent cart and orders. <a href="https://catstore-puce.vercel.app">Demo</a> on Vercel.</sub>
+<sub>Also: <a href="https://github.com/ARIOT117/CATSTORE">CATSTORE</a> (Snacks and Cats) — PHP + MySQL site for a cat café in Chihuahua: menu, accounts, persistent cart and orders. <a href="https://web-production-1899fab5.up.railway.app/">Live site</a> on Railway.</sub>
 
 ---
 
@@ -74,7 +74,7 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 | Game | <img src="https://skillicons.dev/icons?i=unity,cs" alt="Unity, C#"> | [Operación Eclipse Rojo](https://github.com/Pholis07/OperacionEclipseRojo) |
 | Backend | <img src="https://skillicons.dev/icons?i=nodejs,php,mysql" alt="Node.js, PHP, MySQL"> | [ApiGym](https://github.com/5-5DE/ApiGym) · [CATSTORE](https://github.com/ARIOT117/CATSTORE) |
 | AI | <img src="assets/ollama.svg" height="48" alt="Ollama" align="middle"> Ollama (local LLMs) | [ARDANG overview](https://github.com/ARIOT117/ARDANG-showcase) |
-| Tools | <img src="https://skillicons.dev/icons?i=linux,git,github,vercel" alt="Linux, Git, GitHub, Vercel"> | [CATSTORE](https://catstore-puce.vercel.app) |
+| Tools | <img src="https://skillicons.dev/icons?i=linux,git,github,vercel" alt="Linux, Git, GitHub, Vercel"> | [ApiGym live](https://apigym-production-b297.up.railway.app/) · [CATSTORE live](https://web-production-1899fab5.up.railway.app/) |
 
 <!-- Cuando publiques javafx-jdbc-crud, sql-database-design y expense-tracker-firebase,
      agrega una fila: | Also | java, mysql, sqlite, firebase | enlaces | -->
@@ -106,7 +106,7 @@ Soy Diego Esparza, desarrollador full-stack enfocado en bases de datos e integra
 
 - **Operación Eclipse Rojo:** juego en Unity/C# para el NASA Space Apps Challenge 2026 (reto Space Mission Design Game), equipo DualDynamics. Obtuvo el 1er lugar en la sede local y ahora compite en la fase global. Mi rol: mecánicas, diseño e interfaz. [Jugar](https://pholis07.github.io/OperacionEclipseRojo/) · [Repo](https://github.com/Pholis07/OperacionEclipseRojo)
 - **Gym Zong:** app Android de rutinas de fuerza que funciona sin conexión (Expo, React Native, TypeScript, SQLite). Proyecto propio de principio a fin, con ideas, QA y propuestas de diseño de Irvin Chavez y Diego Soto. [Vitrina](https://github.com/ARIOT117/Gym-Zong-showcase)
-- **ApiGym:** API de 1,257 ejercicios con animación SVG; equipo 5-5DE. Escribí las instrucciones de cómo construirla, generé los SVG animados y redacté la información. [Repo](https://github.com/5-5DE/ApiGym)
+- **ApiGym:** API de 1,257 ejercicios con animación SVG; equipo 5-5DE. Escribí las instrucciones de cómo construirla, generé los SVG animados y redacté la información. [En vivo](https://apigym-production-b297.up.railway.app/) · [Repo](https://github.com/5-5DE/ApiGym)
 - **ARDANG:** asistente de IA local-first que responde desde mis notas de Obsidian con un modelo local (Python, Ollama).
 - **Mi Linux:** plataforma que genera un script post-instalación de Linux; hice el front end.
 - **Zumek:** planificador de comidas basado en presupuesto; hice el diseño de la base de datos y de la interfaz.
