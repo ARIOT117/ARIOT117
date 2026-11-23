@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  <a href="https://ariot117.vercel.app">https://ariot117.vercel.app</a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Chihuahua,_Mexico-555555?style=flat" alt="Chihuahua, Mexico">
   <img src="https://img.shields.io/badge/Spanish-native-555555?style=flat" alt="Spanish native">
   <img src="https://img.shields.io/badge/English-B1-555555?style=flat" alt="English B1">
@@ -14,6 +18,24 @@
 ---
 
 ## What I build
+
+### Operación Eclipse Rojo — space mission design game · *team DualDynamics*
+A Unity/C# game for the NASA Space Apps Challenge 2026 (Space Mission Design Game challenge). It won 1st place at the local event and is now competing globally.
+- **My role:** game mechanics, design and UI.
+- **Stack:** Unity · C#
+- **→** [Play](https://pholis07.github.io/OperacionEclipseRojo/) · [Repo](https://github.com/Pholis07/OperacionEclipseRojo)
+
+### Gym Zong — offline-first strength-training app · *solo project*
+An Android app for strength routines: open it, see what is on today, log the workout, check your progress. Data lives on the phone and works offline.
+- **My role:** everything, end to end. Ideas, QA and design proposals from Irvin Chavez and Diego Soto.
+- **Stack:** Expo · React Native · TypeScript · SQLite
+- **→** [Showcase](https://github.com/ARIOT117/Gym-Zong-showcase)
+
+### ApiGym — exercise API · *team 5-5DE*
+An API with 1,257 exercises. Each one has an SVG animation, Spanish content and metadata (difficulty, mechanics, force, equipment).
+- **My role:** wrote the build instructions, generated the animated SVGs and wrote the exercise information.
+- **Stack:** Node.js
+- **→** [Repo](https://github.com/5-5DE/ApiGym)
 
 ### ARDANG — local-first AI assistant over my notes · *solo project*
 A personal assistant that answers questions from my Obsidian vault using a language model running on my own PC — no cloud, and every answer shows which notes it came from.
@@ -37,7 +59,7 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 - **Stack:** TypeScript · React Native (Expo) · PostgreSQL · Supabase
 - **→** [Repo](https://github.com/Gangbangers-Evolution/Zumek)
 
-<sub>Also: <a href="https://catstore-puce.vercel.app">CATSTORE</a> — static storefront deployed on Vercel.</sub>
+<sub>Also: <a href="https://github.com/ARIOT117/CATSTORE">CATSTORE</a> (Snacks and Cats) — PHP + MySQL site for a cat café in Chihuahua: menu, accounts, persistent cart and orders. <a href="https://catstore-puce.vercel.app">Demo</a> on Vercel.</sub>
 
 ---
 
@@ -46,9 +68,11 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 
 | Area | Technologies | Evidence |
 | --- | --- | --- |
-| Languages | <img src="https://skillicons.dev/icons?i=py,ts,js,html,css" alt="Python, TypeScript, JavaScript, HTML, CSS"> | [ARDANG overview](https://github.com/ARIOT117/ARDANG-showcase) · [Zumek](https://github.com/Gangbangers-Evolution/Zumek) · [CATSTORE](https://github.com/ARIOT117/CATSTORE) · [Mi Linux](https://github.com/christianestrada1102/Mi-Linux) |
+| Languages | <img src="https://skillicons.dev/icons?i=py,ts,js,cs,php,html,css" alt="Python, TypeScript, JavaScript, C#, PHP, HTML, CSS"> | [Eclipse Rojo](https://github.com/Pholis07/OperacionEclipseRojo) · [ARDANG overview](https://github.com/ARIOT117/ARDANG-showcase) · [Zumek](https://github.com/Gangbangers-Evolution/Zumek) · [CATSTORE](https://github.com/ARIOT117/CATSTORE) · [Mi Linux](https://github.com/christianestrada1102/Mi-Linux) |
 | Mobile | <img src="https://skillicons.dev/icons?i=react" height="48" alt="React Native" align="middle"> React Native · Expo | [Zumek](https://github.com/Gangbangers-Evolution/Zumek) |
-| Data | <img src="https://skillicons.dev/icons?i=postgres,supabase" alt="PostgreSQL, Supabase"> | [Zumek](https://github.com/Gangbangers-Evolution/Zumek) |
+| Data | <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,mysql" alt="PostgreSQL, Supabase, SQLite, MySQL"> | [Zumek](https://github.com/Gangbangers-Evolution/Zumek) · [Gym Zong](https://github.com/ARIOT117/Gym-Zong-showcase) |
+| Game | <img src="https://skillicons.dev/icons?i=unity,cs" alt="Unity, C#"> | [Operación Eclipse Rojo](https://github.com/Pholis07/OperacionEclipseRojo) |
+| Backend | <img src="https://skillicons.dev/icons?i=nodejs,php,mysql" alt="Node.js, PHP, MySQL"> | [ApiGym](https://github.com/5-5DE/ApiGym) · [CATSTORE](https://github.com/ARIOT117/CATSTORE) |
 | AI | <img src="assets/ollama.svg" height="48" alt="Ollama" align="middle"> Ollama (local LLMs) | [ARDANG overview](https://github.com/ARIOT117/ARDANG-showcase) |
 | Tools | <img src="https://skillicons.dev/icons?i=linux,git,github,vercel" alt="Linux, Git, GitHub, Vercel"> | [CATSTORE](https://catstore-puce.vercel.app) |
 
@@ -58,7 +82,8 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 ---
 
 ## Currently
-- Building ARDANG one phase at a time.
+- Competing in the global round of NASA Space Apps 2026 with Operación Eclipse Rojo.
+- Building ARDANG.
 - Studying for a TSU in Multiplatform Software Development at Universidad Tecnológica de Chihuahua (UTCH).
 
 ## Open to
@@ -68,11 +93,8 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 ## Contact
 
 <p>
-  <a href="mailto:diegoisaiuwu@gmail.com"><img src="https://img.shields.io/badge/Email-diegoisaiuwu%40gmail.com-555555?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/diego-isai-esparza-barron-56a38a43b/"><img src="https://img.shields.io/badge/LinkedIn-Diego_Esparza-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <!-- Portafolio: descomenta cuando exista
-  <a href="[COMPLETAR URL]"><img src="https://img.shields.io/badge/Portfolio-visit-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  -->
+  <a href="https://ariot117.vercel.app"><img src="https://img.shields.io/badge/Portfolio-visit-111111?style=flat&logo=vercel&logoColor=white" alt="Portfolio"></a>
 </p>
 
 ---
@@ -82,10 +104,15 @@ A cross-platform app (web, Android, iOS) that builds a weekly meal plan starting
 
 Soy Diego Esparza, desarrollador full-stack enfocado en bases de datos e integración de IA, estudiante de TSU en Desarrollo de Software Multiplataforma en la UTCH (Chihuahua, México).
 
+- **Operación Eclipse Rojo:** juego en Unity/C# para el NASA Space Apps Challenge 2026 (reto Space Mission Design Game), equipo DualDynamics. Obtuvo el 1er lugar en la sede local y ahora compite en la fase global. Mi rol: mecánicas, diseño e interfaz. [Jugar](https://pholis07.github.io/OperacionEclipseRojo/) · [Repo](https://github.com/Pholis07/OperacionEclipseRojo)
+- **Gym Zong:** app Android de rutinas de fuerza que funciona sin conexión (Expo, React Native, TypeScript, SQLite). Proyecto propio de principio a fin, con ideas, QA y propuestas de diseño de Irvin Chavez y Diego Soto. [Vitrina](https://github.com/ARIOT117/Gym-Zong-showcase)
+- **ApiGym:** API de 1,257 ejercicios con animación SVG; equipo 5-5DE. Escribí las instrucciones de cómo construirla, generé los SVG animados y redacté la información. [Repo](https://github.com/5-5DE/ApiGym)
 - **ARDANG:** asistente de IA local-first que responde desde mis notas de Obsidian con un modelo local (Python, Ollama).
 - **Mi Linux:** plataforma que genera un script post-instalación de Linux; hice el front end.
 - **Zumek:** planificador de comidas basado en presupuesto; hice el diseño de la base de datos y de la interfaz.
 - **Busco:** prácticas full-stack, backend o de datos, remoto o en Chihuahua.
 
-Contacto: diegoisaiuwu@gmail.com · [LinkedIn](https://www.linkedin.com/in/diego-isai-esparza-barron-56a38a43b/)
+Portafolio: [https://ariot117.vercel.app](https://ariot117.vercel.app)
+
+Contacto: [LinkedIn](https://www.linkedin.com/in/diego-isai-esparza-barron-56a38a43b/)
 </details>
