@@ -19,74 +19,28 @@
   <a href="https://ariot117.vercel.app/en"><img src="assets/carrusel.svg" alt="Carousel of the cover images of nine projects: Gym Zong, ARDANG, Lanza, Lanza Proof, Mi Linux, iMoney, ApiGym, CATSTORE and Operación Eclipse Rojo" width="100%"></a>
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/eclipse-rojo"><img src="assets/eclipse-rojo.webp" alt="Operación Eclipse Rojo: Mars mission design game. 1st place, local event, NASA Space Apps 2026." width="100%"></a>
-</td>
-<td width="50%" valign="middle">
-<b><a href="https://ariot117.vercel.app/en/p/eclipse-rojo">Operación Eclipse Rojo</a></b><br>
-Mars mission design game. 1st place, local event, NASA Space Apps 2026.<br>
-<sub>Mechanics, design and UI · team DualDynamics</sub><br><sub><a href="https://pholis07.github.io/OperacionEclipseRojo/">Play</a> · <a href="https://github.com/Pholis07/OperacionEclipseRojo">Repo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/gym-zong"><img src="assets/gym-zong.webp" alt="Gym Zong: Offline Android app for strength routines." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/gym-zong">Gym Zong</a></b><br>
-Offline Android app for strength routines.<br>
-<sub>Solo project</sub><br><sub><a href="https://github.com/ARIOT117/Gym-Zong-showcase">Showcase</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/ardang"><img src="assets/ardang.webp" alt="ARDANG: Local assistant that answers from my notes and shows the evidence." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/ardang">ARDANG</a></b><br>
-Local assistant that answers from my notes and shows the evidence.<br>
-<sub>Solo project</sub><br><sub><a href="https://github.com/ARIOT117/ARDANG-showcase">Overview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/lanza"><img src="assets/lanza.webp" alt="Lanza: Website for the software studio I run in Chihuahua." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/lanza">Lanza</a></b><br>
-Website for the software studio I run in Chihuahua.<br>
-<sub>Own product</sub><br><sub><a href="https://www.lanzaiacuu.com/">Visit</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/lanza-proof"><img src="assets/lanza-proof.webp" alt="Lanza Proof: Website audits you can repeat and verify." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/lanza-proof">Lanza Proof</a></b><br>
-Website audits you can repeat and verify.<br>
-<sub>Internal tool</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/milinux"><img src="assets/milinux.webp" alt="Mi Linux: Desktop app to move your files to Linux, inside Christian Estrada's platform." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/milinux">Mi Linux</a></b><br>
-Desktop app to move your files to Linux, inside Christian Estrada's platform.<br>
-<sub>Migration app, parts of the website and ideas · platform and Lin by Christian Estrada, used with permission</sub><br><sub><a href="https://milinux.app">Platform</a> · <a href="https://github.com/christianestrada1102/Mi-Linux">Repo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/imoney"><img src="assets/imoney.webp" alt="iMoney: Personal finance for students." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/imoney">iMoney</a></b><br>
-Personal finance for students.<br>
-<sub>AI receipt reading and spending insights · team project</sub><br><sub><a href="https://imoney-demo.vercel.app">Demo</a></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/apigym"><img src="assets/apigym.webp" alt="ApiGym: 1,257 animated exercises with Spanish content." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/apigym">ApiGym</a></b><br>
-1,257 animated exercises with Spanish content.<br>
-<sub>Animated SVGs and exercise data · team 5-5DE</sub><br><sub><a href="https://github.com/5-5DE/ApiGym">Repo</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ariot117.vercel.app/en/p/catstore"><img src="assets/catstore.webp" alt="CATSTORE: Website for a cat café in Chihuahua." width="100%"></a>
-<br><b><a href="https://ariot117.vercel.app/en/p/catstore">CATSTORE</a></b><br>
-Website for a cat café in Chihuahua.<br>
-<sub>School project</sub><br><sub><a href="https://catstore-puce.vercel.app">Demo</a> · <a href="https://github.com/ARIOT117/CATSTORE">Repo</a></sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://ariot117.vercel.app/en/p/eclipse-rojo"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/tarjetas/eclipse-rojo-dark.webp"><source media="(max-width: 767px)" srcset="assets/tarjetas/eclipse-rojo-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/eclipse-rojo-ancha-dark.webp"><img src="assets/tarjetas/eclipse-rojo-ancha-light.webp" alt="Operación Eclipse Rojo: Mars mission design game. 1st place, local event, NASA Space Apps 2026. Mechanics, design and UI · team DualDynamics" width="824"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/gym-zong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/gym-zong-dark.webp"><img src="assets/tarjetas/gym-zong-light.webp" alt="Gym Zong: Offline Android app for strength routines. Solo project" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/ardang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/ardang-dark.webp"><img src="assets/tarjetas/ardang-light.webp" alt="ARDANG: Local assistant that answers from my notes and shows the evidence. Solo project" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/lanza"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/lanza-dark.webp"><img src="assets/tarjetas/lanza-light.webp" alt="Lanza: Website for the software studio I run in Chihuahua. Own product" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/lanza-proof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/lanza-proof-dark.webp"><img src="assets/tarjetas/lanza-proof-light.webp" alt="Lanza Proof: Website audits you can repeat and verify. Internal tool" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/milinux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/milinux-dark.webp"><img src="assets/tarjetas/milinux-light.webp" alt="Mi Linux: Desktop app to move your files to Linux, inside Christian Estrada's platform. Migration app, parts of the website and ideas · platform and Lin by Christian Estrada, used with permission" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/imoney"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/imoney-dark.webp"><img src="assets/tarjetas/imoney-light.webp" alt="iMoney: Personal finance for students. AI receipt reading and spending insights · team project" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/apigym"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/apigym-dark.webp"><img src="assets/tarjetas/apigym-light.webp" alt="ApiGym: 1,257 animated exercises with Spanish content. Animated SVGs and exercise data · team 5-5DE" width="410"></picture></a>
+  <a href="https://ariot117.vercel.app/en/p/catstore"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjetas/catstore-dark.webp"><img src="assets/tarjetas/catstore-light.webp" alt="CATSTORE: Website for a cat café in Chihuahua. School project" width="410"></picture></a>
+</p>
+
+<p align="center">
+  <b>Operación Eclipse Rojo</b>: <a href="https://pholis07.github.io/OperacionEclipseRojo/">Play</a> · <a href="https://github.com/Pholis07/OperacionEclipseRojo">Repo</a><br>
+  <b>Gym Zong</b>: <a href="https://github.com/ARIOT117/Gym-Zong-showcase">Showcase</a><br>
+  <b>ARDANG</b>: <a href="https://github.com/ARIOT117/ARDANG-showcase">Overview</a><br>
+  <b>Lanza</b>: <a href="https://www.lanzaiacuu.com/">Visit</a><br>
+  <b>Mi Linux</b>: <a href="https://milinux.app">Platform</a> · <a href="https://github.com/christianestrada1102/Mi-Linux">Repo</a><br>
+  <b>iMoney</b>: <a href="https://imoney-demo.vercel.app">Demo</a><br>
+  <b>ApiGym</b>: <a href="https://github.com/5-5DE/ApiGym">Repo</a><br>
+  <b>CATSTORE</b>: <a href="https://catstore-puce.vercel.app">Demo</a> · <a href="https://github.com/ARIOT117/CATSTORE">Repo</a>
+</p>
 
 Also: [Zumek](https://github.com/Gangbangers-Evolution/Zumek), a budget-first weekly meal planner built with my team at Innovathon 2026. I worked on the idea, the screens and the database.
 
