@@ -8,6 +8,7 @@ const { chromium } = createRequire(import.meta.url)('playwright-core');
 
 const PROYECTOS = [
   ['eclipse-rojo', 'Operación Eclipse Rojo', 'Mars mission design game. 1st place, local event, NASA Space Apps 2026.', 'Mechanics, design and UI · team DualDynamics'],
+  ['spoty', 'Spoty', 'Spotify player for GNOME with lyrics and a panel widget.', 'Solo project · Rust and GTK4'],
   ['gym-zong', 'Gym Zong', 'Offline Android app for strength routines.', 'Solo project'],
   ['ardang', 'ARDANG', 'Local assistant that answers from my notes and shows the evidence.', 'Solo project'],
   ['lanza', 'Lanza', 'Website for the software studio I run in Chihuahua.', 'Own product'],
@@ -45,8 +46,8 @@ img{display:block;object-fit:cover;${ancha ? 'width:432px;height:270px' : 'width
 section{display:flex;flex-direction:column;${ancha ? 'flex:1;justify-content:center;padding:0 28px;height:270px' : 'padding:14px 16px;height:146px'}}
 h1,p{overflow:hidden}
 h1{font-size:${ancha ? '28px;line-height:34px;max-height:68px' : '19px;line-height:24px;max-height:24px;white-space:nowrap'};font-weight:600;letter-spacing:-.01em}
-.d{margin-top:${ancha ? 12 : 6}px;font-size:${ancha ? '18px;line-height:27px;max-height:81px' : '15px;line-height:21px;max-height:42px'}}
-.r{margin-top:${ancha ? '16px' : 'auto'};font-size:${ancha ? '15px;line-height:21px;max-height:42px' : '13px;line-height:18px;max-height:36px'};color:${t.atenuado}}
+.d{margin-top:${ancha ? 12 : 6}px;font-size:${ancha ? '18px;line-height:27px;max-height:81px' : '15px;line-height:21px;max-height:63px'}}
+.r{margin-top:${ancha ? '16px' : 'auto'};font-size:${ancha ? '15px;line-height:21px;max-height:63px' : '13px;line-height:18px;max-height:36px'};color:${t.atenuado}}
 .d,.r{flex:none;text-wrap:pretty}
 </style><article><img src="data:image/webp;base64,${portadas[slug]}" alt=""><section><h1>${nombre}</h1><p class="d">${desc}</p><p class="r">${rol}</p></section></article>`;
 
@@ -55,7 +56,7 @@ mkdirSync(salida, { recursive: true });
 const navegador = await chromium.launch({ executablePath: process.env.CHROMIUM });
 try {
   const pagina = await navegador.newPage({ viewport: { width: 824, height: 100 }, deviceScaleFactor: 2 });
-  const piezas = [...PROYECTOS.map((p) => [p, false]), [PROYECTOS[0], true]];
+  const piezas = [...PROYECTOS.map((p) => [p, false]), ...PROYECTOS.filter(([slug]) => ['eclipse-rojo', 'milinux'].includes(slug)).map((p) => [p, true])];
   for (const [proyecto, ancha] of piezas) {
     for (const [tema, colores] of Object.entries(TEMAS)) {
       const nombre = `${proyecto[0]}${ancha ? '-ancha' : ''}-${tema}.webp`;

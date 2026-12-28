@@ -1,0 +1,50 @@
+Cambios sobre git-stats (MIT, Copyright (c) 2026 CodeByNas, https://github.com/christianestrada1102/git-stats) en 8e123271473e69597844c7c89c07e5a2bc1fadf5
+diff --git a/src/index.mjs b/src/index.mjs
+index 65173d8..75cf79d 100644
+--- a/src/index.mjs
++++ b/src/index.mjs
+@@ -46,7 +46,7 @@ const pack = (list) => {
+ const expand = (p) => Array.from({ length: p.repos }, (_, i) => ({ isPrivate: p.private, languages: { edges: i ? [] : Object.entries(p.sizes).map(([name, [size, color]]) => ({ size, node: { name, color } })) } }));
+ 
+ const [stats, list] = await Promise.all([load(token, login), repos()]);
+-const data = shape(stats, list, env('GIT_STATS_HIDE', HIDDEN));
++const data = shape(stats, list.filter((r) => !r.isPrivate), env('GIT_STATS_HIDE', HIDDEN));
+ const files = chosen.flatMap((name) => render(name, data, themes, opts)).map(([name, svg]) => [`${name}.svg`, svg]);
+ // The README of the preset, ready to paste
+ if (preset) files.push(['snippet.md', `${markdown(blocks(presets[preset].items, named(templates, lang), dyed(filesOf(data, opts), accent), !background), `${out.replace(/^\.\/|\/$/g, '')}/`)}\n`]);
+diff --git a/src/spray.mjs b/src/spray.mjs
+index bb6545d..642e5f7 100644
+--- a/src/spray.mjs
++++ b/src/spray.mjs
+@@ -18,8 +18,9 @@ const ABC = {
+   4: [8.4, 'M5.4 -.4L0 9.8L8.8 9M6.2 5.2L5.6 14.8'], 5: [8, 'M7.8 .2L1.4 .6L1 6.4C8.4 4 9.6 13.8 3.4 14C1.6 14 .4 13 -.2 11.8'],
+   6: [8.2, 'M7 -.2C2.6 1.6 .2 6.4 .6 10.4C1.2 15.6 8 14.8 7.8 10C7.6 5.8 2 6.2 .8 10'], 7: [8, 'M-.2 .8L8 0L2.8 14.8M1.8 7.6L7 6.8'],
+   8: [8.4, 'M7 2.6C5 -1.4 .6 .4 1.6 4C2.6 7 8 7.2 7.8 10.8C7.4 15.4 .4 15 .6 10.6C.8 7.2 7.6 6.2 7 2.6'], 9: [8.2, 'M7.4 4.4C7 -1.2 .4 -.8 .6 4.2C.8 8.8 6.8 8 7.4 4.2L6.2 14.8'],
+-  '-': [5.4, 'M0 8L5.4 7.2'], '_': [7, 'M0 14.4L7 13.8'], ' ': [4.5, ''], '.': [2, 'M.8 13.4L1 13.8'],
++  '-': [5.4, 'M0 8L5.4 7.2'], '_': [7, 'M0 14.4L7 13.8'], ' ': [4.5, ''], '.': [2.6, 'M1.2 13.2L1.4 13.7'],
+   '+': [6.6, 'M3.4 3.6L3.2 11.4M-.2 7.8L6.8 7.2'], '#': [8.4, 'M3 -.2L1.6 14.4M7 -.4L5.6 14.2M0 4.8L8.8 4.2M-.4 10L8.2 9.4'], '/': [6, 'M6 -.6L0 14.8'],
++  '%': [9, 'M8 -.4L1 14.6M2.4 .4C-.4 .6 -.2 5.4 2.2 5.4C4.8 5.4 4.8 .2 2 .4M7.2 9.2C4.6 9.4 4.8 14.2 7 14.2C9.6 14.2 9.6 9 6.8 9.2'],
+ };
+ // Only what the alphabet can write: accents go, and anything else becomes a dash
+ export const tag = (s) => [...String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase()].map((c) => (ABC[c] ? c : '-'));
+diff --git a/src/templates/index.mjs b/src/templates/index.mjs
+index 5933009..8ffaf4d 100644
+--- a/src/templates/index.mjs
++++ b/src/templates/index.mjs
+@@ -98,6 +98,7 @@ import scenes from '../packs/scenes.mjs';
+ import things from '../packs/things.mjs';
+ import agents from '../packs/agents.mjs';
+ import painting from '../packs/painting.mjs';
++import streetpaint from '../packs/streetpaint.mjs';
+ import nature from '../packs/nature.mjs';
+ import objects from '../packs/objects.mjs';
+ import { fill } from '../auto.mjs';
+@@ -189,7 +190,7 @@ const own = {
+ };
+ 
+ const ORDER = ['Agents', 'New Year', 'Graffiti', 'Video games', 'Christmas', 'Commits', 'Banners', 'Repositories', 'Headers', 'Pull requests and issues', 'Text', 'People and totals', 'About you', 'Projects', 'Experience', 'Stack and links', 'Lists', 'Quotes and notes', 'Your numbers', 'Code', 'Activity', 'Languages', 'GitHub numbers', 'Dividers', 'Endings', 'Playful', 'Basics'];
+-export const templates = Object.fromEntries(Object.entries({ ...banners, ...own, ...text, ...content, ...code, ...github, ...christmas, ...graffiti, ...arcade, ...arena, ...alive, ...newyear, ...scenes, ...things, ...painting, ...agents, ...nature, ...objects }).sort(([, a], [, b]) => ORDER.indexOf(a.group) - ORDER.indexOf(b.group)));
++export const templates = Object.fromEntries(Object.entries({ ...banners, ...own, ...text, ...content, ...code, ...github, ...christmas, ...graffiti, ...arcade, ...arena, ...alive, ...newyear, ...scenes, ...things, ...painting, ...streetpaint, ...agents, ...nature, ...objects }).sort(([, a], [, b]) => ORDER.indexOf(a.group) - ORDER.indexOf(b.group)));
+ 
+ // Shown first in the gallery
+ export const fresh = ['painted', 'hopping', 'lamp', 'oil', 'crew', 'enso', 'strokes', 'brushed', 'parade', 'madewith', 'brushline', 'ridges', 'current', 'blossom', 'postcard', 'swatches', 'reeds', 'flock', 'iceberg', 'burst', 'globe', 'bookshelf', 'badge', 'typewriter', 'hourglass', 'cradle', 'claw', 'coaster', 'cargo', 'hand', 'vinyl', 'multiverse', 'stamps', 'pegs', 'rack', 'balldrop', 'koi', 'cassette', 'metro', 'fireworks', 'garden', 'toast', 'boarding', 'newspaper', 'balloons', 'pianoroll', 'goals', 'seismograph', 'shooter', 'bonsai', 'annual', 'pet', 'snake', 'dither', 'circuit', 'market', 'life', 'native', 'graffiti', 'avatar', 'platforms', 'fighter', 'train', 'display', 'holo', 'dialogue', 'trophy', 'loading', 'xmastree', 'snowglobe', 'gifts', 'sleigh', 'countdown', 'stockings', 'hours', 'lines', 'credits', 'langyears', 'tabs', 'lifelines', 'glass', 'commitlog', 'rings', 'twoyears', 'shore', 'nextmark', 'bauhaus', 'marker', 'onetool'];
